@@ -5,7 +5,7 @@ U prvoj sedmici, zaključno sa 10. novembrom 2018, ugrađene su sledeće funkcio
 
 U toku druge sedmice očekuje se naredna dorada projekta:
 * modularizacija koda u kontekstu pripreme za uvođenje terena i kretanja:
-  * pravljenje struktura za objekat i kameru umesto "golih" promenljivih,
+  * pravljenje struktura za objekat i kameru umesto „sirovih” promenljivih,
   * izdvajanje bliskih radnji (npr. inicijalizacija Gluta) u funkcije,
 * eventualno dorada već implementiranih funkcionalnosti:
   * omogućavanje kretanja kamere u osam pravaca umesto samo četiri,
