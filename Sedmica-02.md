@@ -1,8 +1,8 @@
 U drugoj sedmici, zaključno sa 15. novembrom 2018, projekat je dorađen na sledeći način:
 * omogućeno kretanje oka u svim pravcima, pa i više istovremeno:
-  * kamera se sada može može kretati i npr. gore-levo, a ne samo odvojeno gore, pa levo,
+  * kamera se sada može kretati i npr. gore-levo, a ne samo odvojeno gore, pa levo,
   * kamera se sada može udaljavati i približavati objektu (treći parametar sfernih koordinata),
-* restruktuiran i modularizovan izvorni kod, zarad lakšeg daljeg rada:
+* restrukturiran i modularizovan izvorni kod, zarad lakšeg daljeg rada:
   * enkapsulirani oko i kliker u strukture i svoja zaglavlja/biblioteke,
   * izdvojene bliske radnje (npr. inicijalizacija Gluta) u funkcije i biblioteke.
 
