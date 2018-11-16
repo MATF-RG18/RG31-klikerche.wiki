@@ -11,6 +11,11 @@ Ovime je ispunjeno sve, pa i više nego što je planirano za ovu sedmicu razvoja
 U toku treće sedmice očekuje se uvođenje sledeće funkcionalnosti:
 * implementacija terena odnosno staze i kretanja po njemu.
 
+U planu su još neke sitne dorade i odlučnija modularizacija, što uključuje:
+* uklanjanje svih magičnih brojeva,
+* potpuno rasterećenje funkcije main,
+* animiranje resetovanja oka.
+
 Stanje programa nakon druge sedmice:
 
 [[https://github.com/MATF-RG18/RG31-klikerche/blob/master/screenshots/02_(2018-11-15).gif|alt=Gif za drugu sedmicu|height=500px]]
