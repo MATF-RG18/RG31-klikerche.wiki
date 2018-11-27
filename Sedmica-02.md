@@ -1,6 +1,6 @@
 U drugoj sedmici, zaključno sa 15. novembrom 2018, projekat je dorađen na sledeći način:
 * omogućeno kretanje oka u svim pravcima, pa i više istovremeno:
-  * kamera se sada može kretati i npr. gore-levo, a ne samo odvojeno gore, pa levo,
+  * kamera se sada može kretati i dijagonalno, a ne samo po glavnim pravcima,
   * kamera se sada može udaljavati i približavati objektu (treći parametar sfernih koordinata),
 * restrukturiran i modularizovan izvorni kod, zarad lakšeg daljeg rada:
   * enkapsulirani oko i kliker u strukture i svoja zaglavlja/biblioteke,
@@ -18,4 +18,4 @@ U planu su još neke sitne dorade i odlučnija modularizacija, što uključuje:
 
 Stanje programa nakon druge sedmice:
 
-[[https://github.com/MATF-RG18/RG31-klikerche/blob/master/screenshots/02_(2018-11-15).gif|alt=Gif za drugu sedmicu|height=500px]]
+[[https://github.com/MATF-RG18/RG31-klikerche/blob/master/slike/02_(2018-11-15).gif|alt=Gif za drugu sedmicu|height=500px]]
