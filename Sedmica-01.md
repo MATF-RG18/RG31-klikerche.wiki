@@ -17,4 +17,4 @@ Otprilike je poznat plan i za treću sedmicu razvoja:
 
 Stanje programa nakon prve sedmice:
 
-[[https://github.com/MATF-RG18/RG31-klikerche/blob/master/screenshots/01_(2018-11-10).gif|alt=Gif za prvu sedmicu|height=500px]]
+[[https://github.com/MATF-RG18/RG31-klikerche/blob/master/slike/01_(2018-11-10).gif|alt=Gif za prvu sedmicu|height=500px]]
