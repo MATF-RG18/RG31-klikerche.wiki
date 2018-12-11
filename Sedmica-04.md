@@ -1,0 +1,36 @@
+U četvrtoj sedmici, zaključno sa 11. decembrom 2018, projekat je dopunjen na sledeći način:
+* implementiran skok klikera,
+* započeto rešavanje problema kotrljanja,
+* dodate dve toggle opcije:
+  * režim prikaza: windowed vs. fullscreen,
+  * pauza: aktivna vs. pasivna animacija.
+
+Od detalja manje bitnih za suštinu projekta, odrađeno je i ovo:
+* povratak na žičanu sferu i teren radi boljeg testiranja,
+* sitne, ali bitne optimizaciono-logističke dorade:
+  * zamena nekih makroa enumima,
+  * razrešavnje rekurzivnih makroa,
+  * ubacivanje iscrtavanja staze u listu,
+  * rasterećenje struktura oka i klikera,
+  * izbačeno svetlo jednako podrazumevanom,
+* malo detaljniji komentari i objašnjenja logike iza koda,
+* famozni ANSI standard, bez posebnog razloga. 😃
+
+Ovime, nažalost, nije ispunjeno sve što je planirano za ovu sedmicu razvoja, ali su zato usput odrađene neke neplanirane stvari, kao što su već pomenute toggle opcije i ovi optimizaciono-logistički tweakovi, koji su znatno poboljšali izvršavanje programa i otklonili dosadašnje kočenje i seckanje, uprkos i dalje slabim tehničkim karakteristikama virtuelne mašine.
+
+U toku pete sedmice očekuje se nešto od narednog:
+* razrešenje problema kotrljanja,
+* proširenje i upotpunjavanje terena,
+* možda neki događaj miša,
+* možda pravljenje eksplicitnog tajmera.
+
+Otprilike je poznat i spisak planiranih funkcionalnosti do završetka projekta, koji se očekuje do Nove godine:
+* ucitavanje staze iz datoteke,
+* možda čak više nivoa, preko globalnog brojača,
+* pravljenje matrice kolizija na osnovu staze,
+* ispit pomoću bitmapa (FPS, čestitke, game over...),
+* teksture i detaljnije modelovanje klikera.
+
+Stanje programa nakon četvrte sedmice:
+
+[[https://github.com/MATF-RG18/RG31-klikerche/blob/master/slike/04_(2018-12-10).gif|alt=Gif za četvrtu sedmicu|height=500px]]
