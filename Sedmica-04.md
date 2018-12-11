@@ -14,7 +14,7 @@ Od detalja manje bitnih za suštinu projekta, odrađeno je i ovo:
   * rasterećenje struktura oka i klikera,
   * izbačeno svetlo jednako podrazumevanom,
 * malo detaljniji komentari i objašnjenja logike iza koda,
-* robusnije linkovanje za npr. sisteme sa X11R6
+* robusnije linkovanje za npr. sisteme sa X11R6,
 * famozni ANSI standard, bez posebnog razloga. 😃
 
 Ovime, nažalost, nije ispunjeno sve što je planirano za ovu sedmicu razvoja, ali su zato usput odrađene neke neplanirane stvari, kao što su već pomenute toggle opcije i ovi optimizaciono-logistički tweakovi, koji su znatno poboljšali izvršavanje programa i otklonili dosadašnje kočenje i seckanje, uprkos i dalje slabim tehničkim karakteristikama virtuelne mašine.
