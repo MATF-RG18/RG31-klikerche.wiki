@@ -12,7 +12,7 @@ Od detalja manje bitnih za suštinu projekta, odrađeno je i ovo:
   * razrešavnje rekurzivnih makroa,
   * ubacivanje iscrtavanja staze u listu,
   * rasterećenje struktura oka i klikera,
-  * izbačeno svetlo jednako podrazumevanom,
+  * izbačeno neprirodno svetlo,
 * malo detaljniji komentari i objašnjenja logike iza koda,
 * robusnije linkovanje za npr. sisteme sa X11R6,
 * famozni ANSI standard, bez posebnog razloga. 😃
