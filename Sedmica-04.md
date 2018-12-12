@@ -1,4 +1,4 @@
-U četvrtoj sedmici, zaključno sa 11. decembrom 2018, projekat je dopunjen na sledeći način:
+U četvrtoj sedmici, zaključno sa 10. decembrom 2018, projekat je dopunjen na sledeći način:
 * implementiran skok klikera,
 * započeto rešavanje problema kotrljanja,
 * dodate dve toggle opcije:
