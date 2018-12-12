@@ -9,7 +9,7 @@ Od detalja manje bitnih za suštinu projekta, odrađeno je i ovo:
 * povratak na žičanu sferu i teren radi boljeg testiranja,
 * sitne, ali bitne optimizaciono-logističke dorade:
   * zamena nekih makroa enumima,
-  * razrešavnje rekurzivnih makroa,
+  * razrešavanje rekurzivnih makroa,
   * ubacivanje iscrtavanja staze u listu,
   * rasterećenje struktura oka i klikera,
   * izbačeno neprirodno svetlo,
