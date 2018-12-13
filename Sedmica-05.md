@@ -1,7 +1,7 @@
 U petoj sedmici, zaključno sa 13. decembrom 2018, projekat je dopunjen na sledeći način:
 * u potpunosti razrešen problem kotrljanja,
 * pređeno sa idle funkcije na eksplicitni tajmer:
-  * pritom uzeto u obzir vreme između dva poziva tempiranih izračunavanja, čime je uspostavljeno uniformno kretanje (tzv. delta movement) nezavisno od različitih brzina računara,
+  * pritom uzeto u obzir vreme između dva poziva tajmera, čime je uspostavljeno uniformno kretanje (tzv. delta movement) nezavisno od različitih brzina računara,
 * ubačena mogućnost čuvanja igre,
 * minimalno dorađena staza.
 
@@ -27,7 +27,7 @@ Otprilike je poznat i spisak planiranih funkcionalnosti do završetka projekta, 
 * ispis pomoću bitmapa (FPS, čestitke, game over, poruke o sačuvanoj i učitanoj igri...),
 * teksture i detaljnije modelovanje klikera.
 
-Levo (iznad) jeste stanje programa nakon pete sedmice, a desno (ispod) bonus gif nastao nakon igranja sa pogledom na scenu, pokušaj fiksiranog oka koje simulira ptičju perspektivu koja liči na kosu ili aksonometrijsku projekciju, a bio bi postavljen na tipku „o”:
+Iznad (levo) prikazano je stanje programa nakon pete sedmice, a ispod (desno) bonus gif nastao nakon igranja sa pogledom na scenu, kao pokušaj postavljanja fiksiranog oka koje simulira ptičju perspektivu koja liči na kosu ili aksonometrijsku projekciju, a bio bi postavljen na tipku „o”:
 
 [[https://github.com/MATF-RG18/RG31-klikerche/blob/master/slike/05_(2018-12-13).gif|alt=Gif za petu sedmicu|height=500px]]
 [[https://github.com/MATF-RG18/RG31-klikerche/blob/master/slike/05_bonus.gif|alt=Bonus gif za petu sedmicu|height=500px]]
