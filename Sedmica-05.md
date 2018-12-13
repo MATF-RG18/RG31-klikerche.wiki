@@ -23,7 +23,7 @@ U toku šeste sedmice očekuje se nešto od narednog:
 * možda neki događaj miša.
 
 Otprilike je poznat i spisak planiranih funkcionalnosti do završetka projekta, koji se očekuje do Nove godine ili Božića, kad već bude kraj za januarski rok:
-* pravljenje matrice i cele mehanike kolizija na osnovu staze,
+* pravljenje matrice i cele mehanike sudara (kolizija) na osnovu staze,
 * ispis pomoću bitmapa (FPS, čestitke, game over, poruke o sačuvanoj i učitanoj igri...),
 * teksture i detaljnije modelovanje klikera (preko površi/trouglova i normala).
 
