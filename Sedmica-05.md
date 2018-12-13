@@ -25,7 +25,7 @@ U toku šeste sedmice očekuje se nešto od narednog:
 Otprilike je poznat i spisak planiranih funkcionalnosti do završetka projekta, koji se očekuje do Nove godine ili Božića, kad već bude kraj za januarski rok:
 * pravljenje matrice i cele mehanike kolizija na osnovu staze,
 * ispis pomoću bitmapa (FPS, čestitke, game over, poruke o sačuvanoj i učitanoj igri...),
-* teksture i detaljnije modelovanje klikera.
+* teksture i detaljnije modelovanje klikera (preko površi/trouglova i normala).
 
 Iznad (levo) prikazano je stanje programa nakon pete sedmice, a ispod (desno) bonus gif nastao nakon igranja sa pogledom na scenu, kao pokušaj postavljanja fiksiranog oka koje simulira ptičju perspektivu koja liči na kosu ili aksonometrijsku projekciju, a bilo bi postavljeno na tipku „o”:
 
