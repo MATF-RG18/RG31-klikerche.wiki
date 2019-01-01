@@ -30,4 +30,4 @@ Dalje ideje za doradu, ako se ikada ukaže prilika da ovaj prototip postane stva
 
 Završno stanje programa nakon sedme sedmice:
 
-[[https://github.com/MATF-RG18/RG31-klikerche/blob/master/slike/07_(2018-12-31).gif|alt=Gif za sedmu sedmicu|height=500px]]
+[[https://github.com/MATF-RG18/RG31-klikerche/blob/master/snimci/07_(2018-12-31).gif|alt=Gif za sedmu sedmicu|height=500px]]
