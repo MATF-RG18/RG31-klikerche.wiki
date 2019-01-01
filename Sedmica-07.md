@@ -21,12 +21,14 @@ Od detalja manje bitnih za suštinu projekta, odrađeno je i ovo:
 
 Ovime je u potpunosti ispunjena zamisao o izgledu i strukturi projekta, pa se ove sedmice on proglašava završenim.
 
-Nažalost, sudari nisu najsavršeniji, pa tako na ćoškovima i uopšteno ivicama prepreka dolazi do presecanja strana prepreke i samog klikera prilikom pada na niže polje; ne i u ambis, pošto je ovo rešeno na bolji način, koji izgleda previše usiljen ako se primeni na prepreke. Međutim, ovo se pokazalo kao komplikovana stvar za popravku, tako da, usled vremenskog ograničenja, nije sasvim rešeno.
+Nažalost, sudari nisu najsavršeniji, pa tako na ćoškovima i uopšteno ivicama prepreka dolazi do presecanja strana prepreke i samog klikera prilikom pada na niže polje; ne i u ambis, pošto je ovo rešeno na bolji način, preko proračunatog odbačaja, koji izgleda previše usiljeno ako se primeni na pad sa prepreke. Međutim, ovo se pokazalo kao komplikovana stvar za popravku, tako da, usled vremenskog ograničenja, nije sasvim rešeno.
 
 Dalje ideje za doradu, ako se ikada ukaže prilika da ovaj prototip postane stvarna igrica:
-* rešavanje problematičnih preklapanja prilikom pada na niže polje,
+* rešavanje problematičnih presecanja prilikom pada na niže polje,
 * ubacivanje nekih artefakata ili novčića na stazu za skupljanje poena,
-* postojanje više matrica u datoteci, a samim tim i više nivoa.
+* postojanje više matrica u datoteci, a samim tim i više nivoa,
+* uključivanje pozadinske muzike i drugih zvukova u igru,
+* postojanje konkretnog glavnog menija sa opcijama...
 
 Završno stanje programa nakon sedme sedmice:
 
