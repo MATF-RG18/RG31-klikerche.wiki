@@ -29,5 +29,5 @@ Otprilike je poznat i spisak planiranih funkcionalnosti do završetka projekta, 
 
 Iznad (levo) prikazano je stanje programa nakon pete sedmice, a ispod (desno) bonus gif nastao nakon igranja sa pogledom na scenu, kao pokušaj postavljanja fiksiranog oka koje simulira ptičju perspektivu koja liči na kosu ili aksonometrijsku projekciju, a bilo bi postavljeno na tipku „o”:
 
-[[https://github.com/MATF-RG18/RG31-klikerche/blob/master/slike/05_(2018-12-13).gif|alt=Gif za petu sedmicu|height=500px]]
-[[https://github.com/MATF-RG18/RG31-klikerche/blob/master/slike/05_bonus.gif|alt=Bonus gif za petu sedmicu|height=500px]]
+[[https://github.com/MATF-RG18/RG31-klikerche/blob/master/snimci/05_(2018-12-13).gif|alt=Gif za petu sedmicu|height=500px]]
+[[https://github.com/MATF-RG18/RG31-klikerche/blob/master/snimci/05_bonus.gif|alt=Bonus gif za petu sedmicu|height=500px]]
