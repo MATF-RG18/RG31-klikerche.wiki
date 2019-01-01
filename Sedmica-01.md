@@ -6,7 +6,7 @@ U prvoj sedmici, zaključno sa 10. novembrom 2018, ugrađene su sledeće funkcio
 U toku druge sedmice očekuje se naredna dorada projekta:
 * modularizacija koda u kontekstu pripreme za uvođenje terena i kretanja:
   * pravljenje struktura za objekat i kameru umesto „sirovih” promenljivih,
-  * izdvajanje bliskih radnji (npr. inicijalizacija Gluta) u funkcije,
+  * izdvajanje bliskih radnji (npr. inicijalizacija GLUT-a) u funkcije,
 * eventualno dorada već implementiranih funkcionalnosti:
   * omogućavanje kretanja kamere u osam pravaca umesto samo četiri,
   * omogućavanje promene udaljenosti kamere (treći parametar sfernih koordinata).
@@ -17,4 +17,4 @@ Otprilike je poznat plan i za treću sedmicu razvoja:
 
 Stanje programa nakon prve sedmice:
 
-[[https://github.com/MATF-RG18/RG31-klikerche/blob/master/slike/01_(2018-11-10).gif|alt=Gif za prvu sedmicu|height=500px]]
+[[https://github.com/MATF-RG18/RG31-klikerche/blob/master/snimci/01_(2018-11-10).gif|alt=Gif za prvu sedmicu|height=500px]]
