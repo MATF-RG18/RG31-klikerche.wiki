@@ -34,4 +34,4 @@ Otprilike je poznat i spisak planiranih funkcionalnosti do završetka projekta, 
 
 Stanje programa nakon četvrte sedmice:
 
-[[https://github.com/MATF-RG18/RG31-klikerche/blob/master/slike/04_(2018-12-10).gif|alt=Gif za četvrtu sedmicu|height=500px]]
+[[https://github.com/MATF-RG18/RG31-klikerche/blob/master/snimci/04_(2018-12-10).gif|alt=Gif za četvrtu sedmicu|height=500px]]
