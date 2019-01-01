@@ -19,4 +19,4 @@ U toku četvrte sedmice očekuje se nešto od narednog:
 
 Stanje programa nakon treće sedmice:
 
-[[https://github.com/MATF-RG18/RG31-klikerche/blob/master/slike/03_(2018-11-26).gif|alt=Gif za treću sedmicu|height=500px]]
+[[https://github.com/MATF-RG18/RG31-klikerche/blob/master/snimci/03_(2018-11-26).gif|alt=Gif za treću sedmicu|height=500px]]
