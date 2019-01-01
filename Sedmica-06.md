@@ -25,4 +25,4 @@ Do završetka projekta, koji se očekuje do Nove godine, planirano je sledeće:
 
 Stanje programa nakon šeste sedmice:
 
-[[https://github.com/MATF-RG18/RG31-klikerche/blob/master/slike/06_(2018-12-24).gif|alt=Gif za šestu sedmicu|height=500px]]
+[[https://github.com/MATF-RG18/RG31-klikerche/blob/master/snimci/06_(2018-12-24).gif|alt=Gif za šestu sedmicu|height=500px]]
