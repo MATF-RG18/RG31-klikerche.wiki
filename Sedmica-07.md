@@ -19,10 +19,14 @@ Od detalja manje bitnih za suštinu projekta, odrađeno je i ovo:
 * ubačeno drugo svetlo, pa su sad dva reflektora,
 * animiran pad kako bi bio zanimljiviji.
 
-Ovime je u potpunosti ispunjena zamisao o izgledu i strukturi projekta, pa se ove sedmice on proglašava završenim. Nažalost, sudari nisu najsavršeniji, pa tako na ćoškovima i uopšteno ivicama prepreka dolazi do presecanja strana prepreke i površine klikera, ali ovo se pokazalo kao napredan koncept za savladavanje, tako da, usled vremenskog ograničenja, nije sasvim rešeno. Dalje ideje za doradu, ako se ikada ukaže prilika da ovaj prototip postane stvarna igrica:
-* rešavanje problematičnih preklapanja prilikom sudara,
-* dodavanja nekih artefakata ili novčića za skupljanje poena,
-* postojanje više matrica u datoteci, samim tim i više nivoa.
+Ovime je u potpunosti ispunjena zamisao o izgledu i strukturi projekta, pa se ove sedmice on proglašava završenim.
+
+Nažalost, sudari nisu najsavršeniji, pa tako na ćoškovima i uopšteno ivicama prepreka dolazi do presecanja strana prepreke i samog klikera prilikom pada na niže polje; ne i u ambis, pošto je ovo rešeno na bolji način, koji izgleda previše usiljen ako se primeni na prepreke. Međutim, ovo se pokazalo kao komplikovanija stvar za savladavanje, tako da, usled vremenskog ograničenja, nije sasvim rešeno.
+
+Dalje ideje za doradu, ako se ikada ukaže prilika da ovaj prototip postane stvarna igrica:
+* rešavanje problematičnih preklapanja prilikom pada na niže polje,
+* ubacivanje nekih artefakata ili novčića na stazu za skupljanje poena,
+* postojanje više matrica u datoteci, a samim tim i više nivoa.
 
 Završno stanje programa nakon sedme sedmice:
 
