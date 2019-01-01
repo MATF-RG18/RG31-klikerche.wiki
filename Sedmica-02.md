@@ -18,4 +18,4 @@ U planu su još neke sitne dorade i odlučnija modularizacija, što uključuje:
 
 Stanje programa nakon druge sedmice:
 
-[[https://github.com/MATF-RG18/RG31-klikerche/blob/master/slike/02_(2018-11-15).gif|alt=Gif za drugu sedmicu|height=500px]]
+[[https://github.com/MATF-RG18/RG31-klikerche/blob/master/snimci/02_(2018-11-15).gif|alt=Gif za drugu sedmicu|height=500px]]
