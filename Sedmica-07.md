@@ -8,7 +8,8 @@ U sedmoj sedmici, zaključno sa 31. decembrom 2018, projekat je dopunjen na sled
 * ubačen ispis teksta pomoću bitmapa:
   * FPS, štoperica, poruke o stanju, čuvanju i čitanju igre,
 * dodate teksture i propratna pozadina scene:
-  * upotreba GLU-ovih quadric objekata za teksturiranje,
+  * upotreba GLU-ovih quadric objekata za kliker i pozadinu,
+  * ručno iscrtavanje i teksturiranje kvadara koji predstavljaju stazu,
   * upotreba biblioteke SOIL za učitavanje tekstura.
 
 Od detalja manje bitnih za suštinu projekta, odrađeno je i ovo:
